@@ -23,7 +23,7 @@ repositories {
 intellijPlatform {
   pluginConfiguration {
     name = "Mpx.js"
-    version = "263.7307.05"
+    version = "263.7307.06"
     ideaVersion {
       sinceBuild = "263.7307.202"
       untilBuild = "263.*"
