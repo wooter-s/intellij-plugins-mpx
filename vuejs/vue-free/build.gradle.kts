@@ -5,8 +5,7 @@ plugins {
 
 dependencies {
   intellijPlatform {
-    bundledPlugins("com.intellij.platform.images", "com.intellij.webstorm.customization")
-    bundledModules("intellij.platform.trialPromotion.common")
+    bundledPlugins("com.intellij.platform.images")
   }
 
   implementation(project(":vuejs-common"))
